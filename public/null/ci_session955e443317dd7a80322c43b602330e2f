@@ -1,0 +1,1 @@
+__ci_last_regenerate|i:1796150773;_ci_previous_url|s:39:"http://localhost:8080/index.php/classes";isLoggedIn|b:1;adminId|s:1:"1";adminName|s:20:"System Administrator";adminUsername|s:5:"admin";adminEmail|s:15:"admin@sms.local";error|s:59:"Cannot delete this class while students are assigned to it.";__ci_vars|a:1:{s:5:"error";s:3:"old";}
